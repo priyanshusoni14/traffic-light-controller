@@ -9,7 +9,7 @@ The design is based on a Finite State Machine (FSM) with emergency vehicle prior
 The design was simulated online using EDA Playground.
 
 🔗 **Simulation Link:**  
-https://edaplayground.com/x/XXXX
+https://edaplayground.com/x/cHxs
 
 ## Features
 - Red, Yellow, Green traffic states
